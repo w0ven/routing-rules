@@ -28,7 +28,7 @@
 | `tiktok` | `domain` | 40 | 0 | TikTok 国际版全量域名 |
 | `bilibili` | `domain` | 53 | 0 | BiliBili 全量域名 |
 | `china-media` | `domain` | 461 | 0 | 中国大陆主流流媒体域名 |
-| `global-media` | `domain` | 2163 | 0 | 国际流媒体与娱乐服务合集 |
+| `global-media` | `domain` | 2164 | 0 | 国际流媒体与娱乐服务合集 |
 | `steam` | `domain` | 61 | 0 | Steam 平台域名 |
 | `game-epic` | `domain` | 30 | 0 | Epic Games |
 | `game-ea` | `domain` | 165 | 0 | EA Games |
@@ -47,5 +47,5 @@
 | `httpdns-block` | `domain` | 67 | 0 | 国内 App HTTPDNS 解析域名拦截（Mihomo/Surge 通用，不含普通业务域） |
 | `test-check` | `domain` | 22 | 0 | 通用 IP / 测速 / DNS 泄露检测域名（干净版，不含 challenges.cloudflare.com） |
 | `block-adobe` | `domain` | 4 | 0 | Adobe 验证与遥测域名屏蔽 |
-| `global` | `domain` | 27244 | 0 | 非中国大陆通用代理域名总集（MetaCubeX geolocation-!cn，Surge 建议使用 DOMAIN-SET） |
+| `global` | `domain` | 27249 | 0 | 非中国大陆通用代理域名总集（MetaCubeX geolocation-!cn，Surge 建议使用 DOMAIN-SET） |
 | `cn` | `domain` | 110177 | 0 | 中国大陆直连域名总集（MetaCubeX cn，Surge 建议使用 DOMAIN-SET） |
