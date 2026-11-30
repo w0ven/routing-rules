@@ -33,7 +33,7 @@
   "stats": {
     "rulesetCount": 47,
     "moduleCount": 1,
-    "totalEntries": 146585
+    "totalEntries": 146586
   },
   "modules": [
     {
@@ -523,7 +523,7 @@
       "category": "media",
       "defaultPolicy": "GlobalMedia",
       "description": "国际流媒体与娱乐服务合集",
-      "entries": 2164,
+      "entries": 2165,
       "extraEntries": 0,
       "noResolve": false,
       "surgeRecommended": "domain-set",

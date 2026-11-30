@@ -28,7 +28,7 @@
 | `tiktok` | `domain` | 40 | 0 | TikTok 国际版全量域名 |
 | `bilibili` | `domain` | 53 | 0 | BiliBili 全量域名 |
 | `china-media` | `domain` | 461 | 0 | 中国大陆主流流媒体域名 |
-| `global-media` | `domain` | 2164 | 0 | 国际流媒体与娱乐服务合集 |
+| `global-media` | `domain` | 2165 | 0 | 国际流媒体与娱乐服务合集 |
 | `steam` | `domain` | 61 | 0 | Steam 平台域名 |
 | `game-epic` | `domain` | 30 | 0 | Epic Games |
 | `game-ea` | `domain` | 165 | 0 | EA Games |

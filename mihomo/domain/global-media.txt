@@ -979,6 +979,7 @@ static.siege-amazon.com
 +.sling.com
 +.slinginternational.com
 +.sndcdn.com
++.snkesports.com
 +.snowmiku.com
 +.solidstate.com
 +.sonemic.com
