@@ -1283,9 +1283,10 @@ s5.mzstatic.com
 +.apple.co.mz
 +.a0pple.net
 +.airtunes.net
++.apple-support.akadns.net
 prod-support.apple-support.akadns.net
 support-china.apple-support.akadns.net
-apple.com.akadns.net
++.apple.com.akadns.net
 adcdownload.apple.com.akadns.net
 cds.apple.com.akadns.net
 certs-lb.apple.com.akadns.net
@@ -1301,9 +1302,10 @@ swcatalog-cdn.apple.com.akadns.net
 swdist.apple.com.akadns.net
 swscan-cdn.apple.com.akadns.net
 weather-data.apple.com.akadns.net
++.cdn-apple.com.akadns.net
 updates-http.cdn-apple.com.akadns.net
 +.courier-push-apple.com.akadns.net
-www-cdn.icloud.com.akadns.net
++.icloud.com.akadns.net
 +.itunes-apple.com.akadns.net
 itunes-apple.com.akadns.net
 amp-api-edge-lb.itunes-apple.com.akadns.net
@@ -1312,9 +1314,10 @@ bag-cdn.itunes-apple.com.akadns.net
 is-ssl.mzstatic.com-cn-lb.itunes-apple.com.akadns.net
 inappcheck-cn.itunes-apple.com.akadns.net
 inappcheck-lb.itunes-apple.com.akadns.net
-configuration-lb.ls-apple.com.akadns.net
++.ls-apple.com.akadns.net
 gspe19-2-cn-ssl.ls-apple.com.akadns.net
 gspe19-cn.ls-apple.com.akadns.net
++.origin-apple.com.akadns.net
 cl1-cdn.origin-apple.com.akadns.net
 cl2-cdn.origin-apple.com.akadns.net
 cl3-cdn.origin-apple.com.akadns.net
@@ -1324,7 +1327,7 @@ dd-cdn.origin-apple.com.akadns.net
 iphone-ld.origin-apple.com.akadns.net
 oscdn.origin-apple.com.akadns.net
 valid.origin-apple.com.akadns.net
-push-apple.com.akadns.net
++.push-apple.com.akadns.net
 init-p01md-lb.push-apple.com.akadns.net
 init-p01st-lb.push-apple.com.akadns.net
 init-s01st-lb.push-apple.com.akadns.net
@@ -1407,7 +1410,9 @@ p-events-delivery.akamaized.net
 +.dvdstudiopro.net
 +.earpod.net
 +.ecgapp.net
++.apple.com.edgekey.net
 store.apple.com.edgekey.net
++.icloud.com.edgekey.net
 +.faceid99.net
 +.facetime.net
 +.gobuyonlinestore.net

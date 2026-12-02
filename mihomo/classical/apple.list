@@ -1283,9 +1283,10 @@ DOMAIN-SUFFIX,applestore.com.my
 DOMAIN-SUFFIX,apple.co.mz
 DOMAIN-SUFFIX,a0pple.net
 DOMAIN-SUFFIX,airtunes.net
+DOMAIN-SUFFIX,apple-support.akadns.net
 DOMAIN,prod-support.apple-support.akadns.net
 DOMAIN,support-china.apple-support.akadns.net
-DOMAIN,apple.com.akadns.net
+DOMAIN-SUFFIX,apple.com.akadns.net
 DOMAIN,adcdownload.apple.com.akadns.net
 DOMAIN,cds.apple.com.akadns.net
 DOMAIN,certs-lb.apple.com.akadns.net
@@ -1301,9 +1302,10 @@ DOMAIN,swcatalog-cdn.apple.com.akadns.net
 DOMAIN,swdist.apple.com.akadns.net
 DOMAIN,swscan-cdn.apple.com.akadns.net
 DOMAIN,weather-data.apple.com.akadns.net
+DOMAIN-SUFFIX,cdn-apple.com.akadns.net
 DOMAIN,updates-http.cdn-apple.com.akadns.net
 DOMAIN-SUFFIX,courier-push-apple.com.akadns.net
-DOMAIN,www-cdn.icloud.com.akadns.net
+DOMAIN-SUFFIX,icloud.com.akadns.net
 DOMAIN-SUFFIX,itunes-apple.com.akadns.net
 DOMAIN,itunes-apple.com.akadns.net
 DOMAIN,amp-api-edge-lb.itunes-apple.com.akadns.net
@@ -1312,9 +1314,10 @@ DOMAIN,bag-cdn.itunes-apple.com.akadns.net
 DOMAIN,is-ssl.mzstatic.com-cn-lb.itunes-apple.com.akadns.net
 DOMAIN,inappcheck-cn.itunes-apple.com.akadns.net
 DOMAIN,inappcheck-lb.itunes-apple.com.akadns.net
-DOMAIN,configuration-lb.ls-apple.com.akadns.net
+DOMAIN-SUFFIX,ls-apple.com.akadns.net
 DOMAIN,gspe19-2-cn-ssl.ls-apple.com.akadns.net
 DOMAIN,gspe19-cn.ls-apple.com.akadns.net
+DOMAIN-SUFFIX,origin-apple.com.akadns.net
 DOMAIN,cl1-cdn.origin-apple.com.akadns.net
 DOMAIN,cl2-cdn.origin-apple.com.akadns.net
 DOMAIN,cl3-cdn.origin-apple.com.akadns.net
@@ -1324,7 +1327,7 @@ DOMAIN,dd-cdn.origin-apple.com.akadns.net
 DOMAIN,iphone-ld.origin-apple.com.akadns.net
 DOMAIN,oscdn.origin-apple.com.akadns.net
 DOMAIN,valid.origin-apple.com.akadns.net
-DOMAIN,push-apple.com.akadns.net
+DOMAIN-SUFFIX,push-apple.com.akadns.net
 DOMAIN,init-p01md-lb.push-apple.com.akadns.net
 DOMAIN,init-p01st-lb.push-apple.com.akadns.net
 DOMAIN,init-s01st-lb.push-apple.com.akadns.net
@@ -1407,7 +1410,9 @@ DOMAIN-SUFFIX,drebeatsdeutschland.net
 DOMAIN-SUFFIX,dvdstudiopro.net
 DOMAIN-SUFFIX,earpod.net
 DOMAIN-SUFFIX,ecgapp.net
+DOMAIN-SUFFIX,apple.com.edgekey.net
 DOMAIN,store.apple.com.edgekey.net
+DOMAIN-SUFFIX,icloud.com.edgekey.net
 DOMAIN-SUFFIX,faceid99.net
 DOMAIN-SUFFIX,facetime.net
 DOMAIN-SUFFIX,gobuyonlinestore.net
