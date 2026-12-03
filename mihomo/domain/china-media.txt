@@ -30,6 +30,7 @@
 +.caijing.com.cn
 +.ccn.com.cn
 +.ccreports.com.cn
++.cctv.com.cn
 +.cctvlib.com.cn
 +.cctvlibrary.com.cn
 +.cctvpro.com.cn
@@ -166,6 +167,7 @@
 +.yangshipin.cn
 +.ynet.cn
 +.youth.cn
++.yspapp.cn
 +.yunnan.cn
 +.zggbdszt.cn
 +.zhiding.cn
@@ -222,6 +224,7 @@
 +.chinaqw.com
 +.chnfund.com
 +.cih-index.com
++.cmgadx.com
 +.cnfol.com
 +.cnfolimg.com
 +.cnhubei.com

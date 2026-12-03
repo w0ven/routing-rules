@@ -40,6 +40,7 @@
 .trae.ai
 .tripo3d.ai
 .typesafe.ai
+.vibes.ai
 .x.ai
 .youmind.ai
 .claude.app
@@ -156,9 +157,12 @@ notebooklm-pa.googleapis.com
 .intercomassets.com
 .intercomcdn.com
 .langchain.com
+.llama.com
 .magnific.com
 .manuscdn.com
 .marscode.com
+.ai.meta.com
+.aidemos.meta.com
 .metaaiusercontent.com
 .metaaivm.com
 .metademolab.com

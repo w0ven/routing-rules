@@ -19660,10 +19660,6 @@ lgelectronics.122.2o7.net
 .akacrypto.net
 .akadeem.net
 .akadns.net
-apple.com.akadns.net
-www-cdn.icloud.com.akadns.net
-configuration-lb.ls-apple.com.akadns.net
-push-apple.com.akadns.net
 .akadns6.net
 .akafms.net
 .akahost.net
