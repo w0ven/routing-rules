@@ -136,6 +136,7 @@ scholar.google.ae
 +.tsi.ai
 +.typesafe.ai
 +.ukit.ai
++.vibes.ai
 +.videoindexer.ai
 +.wombo.ai
 +.wyndlabs.ai
@@ -11370,6 +11371,7 @@ api.viu.now.com
 +.payserve.com
 +.paywb.com
 +.payypal.com
++.payzonaecom.com
 +.pbabes.com
 +.pbworks.com
 +.pbxes.com
@@ -11995,6 +11997,7 @@ rsshub.pseudoyu.com
 +.shortconn.im.qcloud.com
 +.qcomgeo2.com
 +.qctconnect.com
++.qgcmz.com
 +.qianglie.com
 +.qiangwaikan.com
 +.qiao-cn.com
@@ -14492,6 +14495,7 @@ rt.services.visualstudio.com
 +.w6un.com
 +.waccas.com
 +.waffle1999.com
++.waifulabs.com
 +.waisongcha.com
 +.ntp1.wakwak.com
 +.ntp2.wakwak.com
@@ -14972,6 +14976,7 @@ rss.wudifeixue.com
 +.xn--r8jwklh769h2mc880dk1o431a.com
 +.xn--r8jwklh769hk43amcfoyl3z3a.com
 +.xn--sjqr38j.com
++.xn--tiq30f9x7a5ym3tz.com
 +.xn--tkry91n.com
 +.xn--u2u927b.com
 +.xn--ubt498knmf.com
@@ -24664,6 +24669,7 @@ edu.tinkoff.ru
 +.yastatic-net.ru
 +.yb-payment.ru
 +.yccdn.ru
++.yclients.ru
 +.yoobusiness.ru
 +.yookassa.ru
 +.yoomoney.ru
