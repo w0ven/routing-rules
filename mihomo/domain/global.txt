@@ -11119,6 +11119,7 @@ api.viu.now.com
 +.onxxxvideo.com
 +.op7979.com
 +.openai.com
++.openaimerge.com
 +.openamt.com
 +.openapiplatform.com
 +.openapiservice.com
@@ -12487,6 +12488,7 @@ rsshub.rssforever.com
 +.seancody.com
 +.seaofsolitude.com
 +.search.com
++.searchgpt.com
 +.searchlightpictures.com
 +.cdn.seatguru.com
 +.seattlefdc.com
