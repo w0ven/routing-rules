@@ -29,7 +29,8 @@ anthropic.com.cdn.cloudflare.net
 +.modelcontextprotocol.com
 +.modelcontextprotocol.net
 
-# 登录与第三方服务（保证登录、帮助中心与主站同一出口）
+# 登录与第三方服务（保证登录、人机验证、帮助中心与主站同一出口）
++.hcaptcha.com
 +.intercom.io
 +.intercomcdn.com
 +.intercomassets.com
