@@ -13,6 +13,7 @@ DOMAIN-SUFFIX,claudeusercontent.com
 DOMAIN-SUFFIX,datadoghq.com
 DOMAIN,http-intake.logs.us5.datadoghq.com
 DOMAIN,accounts.google.com
+DOMAIN-SUFFIX,hcaptcha.com
 DOMAIN-SUFFIX,intercomassets.com
 DOMAIN-SUFFIX,intercomcdn.com
 DOMAIN-SUFFIX,modelcontextprotocol.com

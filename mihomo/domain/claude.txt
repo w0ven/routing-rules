@@ -13,6 +13,7 @@ browser-intake-us5-datadoghq.com
 +.datadoghq.com
 http-intake.logs.us5.datadoghq.com
 accounts.google.com
++.hcaptcha.com
 +.intercomassets.com
 +.intercomcdn.com
 +.modelcontextprotocol.com

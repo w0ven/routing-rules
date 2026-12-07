@@ -3,14 +3,14 @@
 | Ruleset | Type | Entries | Extra Rules (List) | Description |
 |---|---:|---:|---:|---|
 | `claude-core` | `domain` | 32 | 0 | Claude 精简核心与内容域名（不含多站共用的第三方登录/监控域名） |
-| `claude` | `domain` | 41 | 3 | Claude 全生态防串出口域名（核心 + 内容 + 登录第三方 + 监控统计 + MCP + d.aiip.si；list 版含 datadog 与官方 IP） |
+| `claude` | `domain` | 42 | 3 | Claude 全生态防串出口域名（核心 + 内容 + 登录第三方 + 监控统计 + MCP + d.aiip.si；list 版含 datadog 与官方 IP） |
 | `claude-ip` | `ipcidr` | 2 | 0 | Anthropic 官方公布的 IPv4 / IPv6 网段兜底 |
 | `chatgpt` | `domain` | 31 | 0 | ChatGPT / OpenAI / Sora / LiveKit / Arkose / Azure 静态资源全量域名 |
 | `gemini` | `domain` | 52 | 0 | Google Gemini / AI Studio / NotebookLM / Antigravity 域名 |
 | `apple-intelligence` | `domain` | 6 | 0 | Apple Intelligence 专用域名（不含普通 iCloud） |
 | `ai-other` | `domain` | 54 | 0 | 其他海外 AI 服务（Perplexity / xAI Grok / Meta AI / Copilot / Cursor / Windsurf / Groq / Suno / HuggingFace 等） |
 | `intelligence` | `domain` | 60 | 0 | Apple Intelligence + 其他海外 AI 合集（适配 Surge Intelligence 策略组） |
-| `ai-all` | `domain` | 268 | 3 | 全部海外 AI 合集（Claude + ChatGPT + Gemini + Intelligence + MetaCubeX category-ai-!cn） |
+| `ai-all` | `domain` | 269 | 3 | 全部海外 AI 合集（Claude + ChatGPT + Gemini + Intelligence + MetaCubeX category-ai-!cn） |
 | `speedtest` | `domain` | 20 | 0 | Ookla Speedtest 测速域名 |
 | `apple-cn` | `domain` | 165 | 0 | Apple 国内直连服务域名 |
 | `apple` | `domain` | 1671 | 0 | Apple 全部服务域名 |

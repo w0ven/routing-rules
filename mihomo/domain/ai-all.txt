@@ -154,6 +154,7 @@ notebooklm-pa.googleapis.com
 +.grokipedia.com
 +.groq.com
 +.gemini.gstatic.com
++.hcaptcha.com
 +.intercomassets.com
 +.intercomcdn.com
 +.langchain.com

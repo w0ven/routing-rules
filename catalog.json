@@ -33,7 +33,7 @@
   "stats": {
     "rulesetCount": 47,
     "moduleCount": 1,
-    "totalEntries": 146624
+    "totalEntries": 146626
   },
   "modules": [
     {
@@ -74,7 +74,7 @@
       "category": "ai",
       "defaultPolicy": "Claude",
       "description": "Claude 全生态防串出口域名（核心 + 内容 + 登录第三方 + 监控统计 + MCP + d.aiip.si；list 版含 datadog 与官方 IP）",
-      "entries": 41,
+      "entries": 42,
       "extraEntries": 3,
       "noResolve": true,
       "surgeRecommended": "rule-set",
@@ -199,7 +199,7 @@
       "category": "ai",
       "defaultPolicy": "AI",
       "description": "全部海外 AI 合集（Claude + ChatGPT + Gemini + Intelligence + MetaCubeX category-ai-!cn）",
-      "entries": 268,
+      "entries": 269,
       "extraEntries": 3,
       "noResolve": true,
       "surgeRecommended": "rule-set",
