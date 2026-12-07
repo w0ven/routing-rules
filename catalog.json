@@ -33,7 +33,7 @@
   "stats": {
     "rulesetCount": 47,
     "moduleCount": 1,
-    "totalEntries": 146586
+    "totalEntries": 146624
   },
   "modules": [
     {
@@ -109,7 +109,7 @@
       "category": "ai",
       "defaultPolicy": "ChatGPT",
       "description": "ChatGPT / OpenAI / Sora / LiveKit / Arkose / Azure 静态资源全量域名",
-      "entries": 27,
+      "entries": 31,
       "extraEntries": 0,
       "noResolve": false,
       "surgeRecommended": "domain-set",
@@ -199,7 +199,7 @@
       "category": "ai",
       "defaultPolicy": "AI",
       "description": "全部海外 AI 合集（Claude + ChatGPT + Gemini + Intelligence + MetaCubeX category-ai-!cn）",
-      "entries": 260,
+      "entries": 268,
       "extraEntries": 3,
       "noResolve": true,
       "surgeRecommended": "rule-set",
@@ -253,7 +253,7 @@
       "category": "services",
       "defaultPolicy": "Apple",
       "description": "Apple 全部服务域名",
-      "entries": 1666,
+      "entries": 1671,
       "extraEntries": 0,
       "noResolve": false,
       "surgeRecommended": "domain-set",
@@ -361,7 +361,7 @@
       "category": "services",
       "defaultPolicy": "Crypto",
       "description": "主流加密货币交易所（OKX / Binance / Bybit）",
-      "entries": 71,
+      "entries": 77,
       "extraEntries": 0,
       "noResolve": false,
       "surgeRecommended": "domain-set",
@@ -380,7 +380,7 @@
       "defaultPolicy": "Google",
       "description": "Google 全家桶域名（list 版含 Google IP 段）",
       "entries": 1079,
-      "extraEntries": 6915,
+      "extraEntries": 6788,
       "noResolve": true,
       "surgeRecommended": "rule-set",
       "paths": {
@@ -505,7 +505,7 @@
       "category": "media",
       "defaultPolicy": "DIRECT",
       "description": "中国大陆主流流媒体域名",
-      "entries": 461,
+      "entries": 464,
       "extraEntries": 0,
       "noResolve": false,
       "surgeRecommended": "domain-set",
@@ -862,7 +862,7 @@
       "category": "core",
       "defaultPolicy": "日常代理",
       "description": "非中国大陆通用代理域名总集（MetaCubeX geolocation-!cn，Surge 建议使用 DOMAIN-SET）",
-      "entries": 27249,
+      "entries": 27261,
       "extraEntries": 0,
       "noResolve": false,
       "surgeRecommended": "domain-set",

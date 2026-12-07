@@ -6760,6 +6760,7 @@ mozilla-ohttp.fastly-edge.com
 +.fetishshrine.com
 +.fetlife.com
 +.ffacebook.com
++.ffbbbdc6d3c353211fe2ba39c9f744cd.com
 +.ffddff.com
 +.fffdm.com
 +.fffucked.com
@@ -14794,6 +14795,7 @@ time.windows.com
 +.wsjplus.com
 +.wsjshop.com
 +.wsjwine.com
++.wsot2022.com
 +.wtfpass.com
 +.wtfpeople.com
 +.wtmobile.com
@@ -15588,6 +15590,7 @@ beck-online.beck.de
 +.enteentegeh.de
 +.epochtimes.de
 +.facebook.de
++.ffe390afd658c19dcbf707e0597b846d.de
 +.finish.de
 +.first-ns.de
 +.icsd.fiz-karlsruhe.de
@@ -16114,6 +16117,7 @@ scholar.google.es
 +.bestpornsites.eu
 +.bitwarden.eu
 +.booksc.eu
++.bybit.eu
 +.cenews.eu
 +.dajiyuan.eu
 +.deepfreeze.eu
@@ -18684,6 +18688,7 @@ blizzard.nefficient.co.kr
 +.visa.ky
 +.2gis.kz
 +.bmw.kz
++.bybit.kz
 +.canon.kz
 +.ozon.com.kz
 +.starbucks.com.kz
@@ -22176,6 +22181,7 @@ rsshub2.asailor.org
 +.business-humanrights.org
 +.busu.org
 +.buyitnow.org
++.bybit.org
 +.bypasscensorship.org
 +.byrut.org
 +.c-span.org
