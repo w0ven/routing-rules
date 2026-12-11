@@ -31,6 +31,8 @@
 +.perplexity.ai
 +.plannotator.ai
 +.pplx.ai
++.qwen.ai
++.qwenlm.ai
 +.sider.ai
 +.skywork.ai
 +.suno.ai

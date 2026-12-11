@@ -121,6 +121,8 @@ scholar.google.ae
 .podwise.ai
 .pornpen.ai
 .pplx.ai
+.qwen.ai
+.qwenlm.ai
 .seodirector.ai
 .shedevrum.ai
 .sider.ai
@@ -1255,7 +1257,8 @@ scholar.google.ca
 .mybmw.ca
 .netflix.ca
 .nikegolf.ca
-.time.nrc.ca
+time.chu.nrc.ca
+time.nrc.ca
 .ntdtv.ca
 .o3o.ca
 .offresspecialesbmw.ca
@@ -15508,7 +15511,8 @@ scholar.google.cz
 .redporno.cz
 .sony.cz
 .starbuckscoffee.cz
-.ntp.ufe.cz
+ntp.ufe.cz
+time.ufe.cz
 .vanishinfo.cz
 .velkaepocha.cz
 .vfsco.cz
@@ -15929,11 +15933,6 @@ scholar.google.com.ec
 .berkeley.edu
 .brookings.edu
 .cmu.edu
-ntp-c.colorado.edu
-ut1-time.colorado.edu
-utcnist.colorado.edu
-utcnist2.colorado.edu
-utcnist3.colorado.edu
 muse.jhu.edu
 .mit.edu
 .princeton.edu
@@ -16575,9 +16574,6 @@ scholar.google.fr
 .nic.gov
 .ncbi.nlm.nih.gov
 .nist.gov
-ntp-b.nist.gov
-ntp-d.nist.gov
-ntp-wwv.nist.gov
 time.nist.gov
 time-a-b.nist.gov
 time-a-g.nist.gov
@@ -16852,10 +16848,12 @@ scholar.google.com.hk
 .google.hk
 .ecert.gov.hk
 .hongkongpost.gov.hk
+stdtime.gov.hk
 .hbogoasia.hk
 .headlinejobs.hk
 .healthreach.hk
 .hkbu.hk
+time.hko.hk
 .hkong.hk
 .hku.hk
 .hkust.hk
@@ -19321,6 +19319,7 @@ hub.slarker.me
 .hojemacau.com.mo
 .hsbc.com.mo
 .mini.com.mo
+time.smg.gov.mo
 .arabysexy.mobi
 .bigindiansex.mobi
 .binancezh.mobi
