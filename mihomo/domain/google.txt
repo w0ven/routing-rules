@@ -241,10 +241,15 @@ analytics.google.com
 +.analytics-alv.google.com
 cache-management-prod.google.com
 redirector.c.chat.google.com
+aicode.clients.google.com
+alkalicore-pa.clients.google.com
+alkalimakersuite-pa.clients.google.com
 c.android.clients.google.com
 appsgenaiserver-pa.clients.google.com
 geminiweb-pa.clients.google.com
+webchannel-alkalimakersuite-pa.clients.google.com
 clients1.google.com
+aicode.clients6.google.com
 alkalicore-pa.clients6.google.com
 alkalimakersuite-pa.clients6.google.com
 appsgenaiserver-pa.clients6.google.com
@@ -630,6 +635,7 @@ crls.pki.goog
 i.pki.goog
 o.pki.goog
 ocsp.pki.goog
+antigravity.static.usercontent.goog
 +.google
 +.adtrafficquality.google
 +.blogspot.gr

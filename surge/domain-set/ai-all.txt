@@ -117,9 +117,15 @@ copilot-telemetry.githubusercontent.com
 copilot-telemetry-service.githubusercontent.com
 accounts.google.com
 .aistudio.google.com
+.antigravity.google.com
 .bard.google.com
+aicode.clients.google.com
+alkalicore-pa.clients.google.com
+alkalimakersuite-pa.clients.google.com
 appsgenaiserver-pa.clients.google.com
 geminiweb-pa.clients.google.com
+webchannel-alkalimakersuite-pa.clients.google.com
+aicode.clients6.google.com
 aistudio-pa.clients6.google.com
 alkalicore-pa.clients6.google.com
 alkalimakersuite-pa.clients6.google.com
@@ -183,6 +189,7 @@ notebooklm-pa.googleapis.com
 .poe.com
 .qoder.com
 openai.qualtrics.com
+.qwen.com
 .searchgpt.com
 .sora.com
 .spicywriter.com
@@ -206,6 +213,7 @@ ai.google.dev
 .diabrowser.engineering
 .datadoghq.eu
 .antigravity-unleash.goog
+antigravity.static.usercontent.goog
 .antigravity.google
 .deepmind.google
 .flow.google

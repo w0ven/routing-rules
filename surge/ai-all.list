@@ -117,9 +117,15 @@ DOMAIN,copilot-telemetry.githubusercontent.com
 DOMAIN,copilot-telemetry-service.githubusercontent.com
 DOMAIN,accounts.google.com
 DOMAIN-SUFFIX,aistudio.google.com
+DOMAIN-SUFFIX,antigravity.google.com
 DOMAIN-SUFFIX,bard.google.com
+DOMAIN,aicode.clients.google.com
+DOMAIN,alkalicore-pa.clients.google.com
+DOMAIN,alkalimakersuite-pa.clients.google.com
 DOMAIN,appsgenaiserver-pa.clients.google.com
 DOMAIN,geminiweb-pa.clients.google.com
+DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
+DOMAIN,aicode.clients6.google.com
 DOMAIN,aistudio-pa.clients6.google.com
 DOMAIN,alkalicore-pa.clients6.google.com
 DOMAIN,alkalimakersuite-pa.clients6.google.com
@@ -183,6 +189,7 @@ DOMAIN-SUFFIX,perplexity.com
 DOMAIN-SUFFIX,poe.com
 DOMAIN-SUFFIX,qoder.com
 DOMAIN,openai.qualtrics.com
+DOMAIN-SUFFIX,qwen.com
 DOMAIN-SUFFIX,searchgpt.com
 DOMAIN-SUFFIX,sora.com
 DOMAIN-SUFFIX,spicywriter.com
@@ -206,6 +213,7 @@ DOMAIN-SUFFIX,v0.dev
 DOMAIN-SUFFIX,diabrowser.engineering
 DOMAIN-SUFFIX,datadoghq.eu
 DOMAIN-SUFFIX,antigravity-unleash.goog
+DOMAIN,antigravity.static.usercontent.goog
 DOMAIN-SUFFIX,antigravity.google
 DOMAIN-SUFFIX,deepmind.google
 DOMAIN-SUFFIX,flow.google
