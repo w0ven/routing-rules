@@ -7574,9 +7574,14 @@ alt5-mtalk.google.com
 alt6-mtalk.google.com
 alt7-mtalk.google.com
 alt8-mtalk.google.com
+aicode.clients.google.com
+alkalicore-pa.clients.google.com
+alkalimakersuite-pa.clients.google.com
 appsgenaiserver-pa.clients.google.com
 geminiweb-pa.clients.google.com
+webchannel-alkalimakersuite-pa.clients.google.com
 clients1.google.com
+aicode.clients6.google.com
 alkalicore-pa.clients6.google.com
 alkalimakersuite-pa.clients6.google.com
 appsgenaiserver-pa.clients6.google.com
@@ -12060,6 +12065,7 @@ ubisoft.siteintercept.qualtrics.com
 .quovadisglobal.com
 .quran.com
 .qwant.com
+.qwen.com
 .qz.com
 .r10s.com
 .r18.com
@@ -16558,6 +16564,7 @@ scholar.google.fr
 .godaddy
 .scat.gold
 .goog
+antigravity.static.usercontent.goog
 .google
 .share.america.gov
 .americorps.gov
