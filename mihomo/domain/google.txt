@@ -8,6 +8,7 @@ scholar.google.ae
 +.google.com.ag
 +.api.ai
 +.google.com.ai
++.g.ai
 +.gemma.ai
 +.blogspot.al
 +.google.al
@@ -514,6 +515,7 @@ cn.widevine.com
 redirector.xn--ngstr-lra8j.com
 +.youtube.com
 +.ads.youtube.com
++.youtube-3rd-party.com
 +.youtube-nocookie.com
 +.youtubeeducation.com
 redirector.c.youtubeeducation.com
@@ -725,6 +727,7 @@ scholar.google.it
 +.google.co.jp
 scholar.google.co.jp
 +.youtube.co.jp
++.doubleclick.ne.jp
 +.youtube.jp
 +.blogspot.co.ke
 +.google.co.ke

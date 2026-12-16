@@ -40,6 +40,7 @@ yt3.googleusercontent.com
 .withyoutube.com
 .youtube.com
 .ads.youtube.com
+.youtube-3rd-party.com
 .youtube-nocookie.com
 .youtubeeducation.com
 .youtubefanfest.com

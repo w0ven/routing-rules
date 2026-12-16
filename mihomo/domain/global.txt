@@ -138,6 +138,7 @@ scholar.google.ae
 +.tsi.ai
 +.typesafe.ai
 +.ukit.ai
++.undetectable.ai
 +.vibes.ai
 +.videoindexer.ai
 +.wombo.ai
@@ -15258,6 +15259,7 @@ rss.wudifeixue.com
 +.youtooz.com
 +.youtrannytube.com
 +.youtube.com
++.youtube-3rd-party.com
 +.youtube-nocookie.com
 +.youtubecisco.com
 +.youtubeeducation.com
@@ -21398,6 +21400,7 @@ vscode-sync-insiders.trafficmanager.net
 +.tunnelblick.net
 +.turbobit.net
 +.tvappstore.net
++.twc1.net
 +.tweez.net
 +.twi-videos.net
 +.twidouga.net
@@ -23272,6 +23275,7 @@ firstsearch.oclc.org
 +.tibetsupportgroup.org
 +.tibetwrites.org
 +.tiktokd.org
++.timeweb.org
 +.tinc-vpn.org
 +.tinhduc.org
 +.tmdb.org
@@ -24513,6 +24517,7 @@ scholar.google.ru
 +.t-ofp.ru
 +.t-pulse.ru
 +.t-static.ru
++.t-static-wv.ru
 +.t-stekovka.ru
 +.t-tech.ru
 +.t-technologies.ru
@@ -24522,6 +24527,7 @@ scholar.google.ru
 +.talantix.ru
 +.tarantoolplus.ru
 +.tatsotsbank.ru
++.tb.ru
 +.tb-esim.ru
 +.tbank.ru
 education.tbank.ru
@@ -24558,6 +24564,7 @@ edu.tinkoff.ru
 +.tsbnk.ru
 +.tusco.ru
 +.tvigle.ru
++.tw1.ru
 +.twcstorage.ru
 +.ubrr.ru
 +.uchi.ru
@@ -24635,6 +24642,7 @@ edu.tinkoff.ru
 +.wbtek.ru
 +.wbwh.ru
 +.steam.cdn.webra.ru
++.webtm.ru
 +.weildberries.ru
 +.welberris.ru
 +.weldberies.ru
@@ -24722,6 +24730,7 @@ edu.tinkoff.ru
 +.ikea.sa
 +.intel.sa
 +.youtube.sa
++.alfabank.sale
 +.moresci.sale
 +.samsung
 +.home.saxo
@@ -25228,6 +25237,7 @@ scholar.google.sk
 +.simpcity.su
 +.t-bank-app.su
 +.technogym.su
++.tw1.su
 +.uguide.su
 +.xmature.su
 +.xxxporn.su

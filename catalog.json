@@ -33,7 +33,7 @@
   "stats": {
     "rulesetCount": 47,
     "moduleCount": 1,
-    "totalEntries": 146626
+    "totalEntries": 146674
   },
   "modules": [
     {
@@ -127,7 +127,7 @@
       "category": "ai",
       "defaultPolicy": "Gemini",
       "description": "Google Gemini / AI Studio / NotebookLM / Antigravity 域名",
-      "entries": 52,
+      "entries": 60,
       "extraEntries": 0,
       "noResolve": false,
       "surgeRecommended": "domain-set",
@@ -199,7 +199,7 @@
       "category": "ai",
       "defaultPolicy": "AI",
       "description": "全部海外 AI 合集（Claude + ChatGPT + Gemini + Intelligence + MetaCubeX category-ai-!cn）",
-      "entries": 269,
+      "entries": 281,
       "extraEntries": 3,
       "noResolve": true,
       "surgeRecommended": "rule-set",
@@ -379,8 +379,8 @@
       "category": "services",
       "defaultPolicy": "Google",
       "description": "Google 全家桶域名（list 版含 Google IP 段）",
-      "entries": 1079,
-      "extraEntries": 6788,
+      "entries": 1088,
+      "extraEntries": 6681,
       "noResolve": true,
       "surgeRecommended": "rule-set",
       "paths": {
@@ -397,7 +397,7 @@
       "category": "media",
       "defaultPolicy": "YouTube",
       "description": "YouTube 全量域名",
-      "entries": 178,
+      "entries": 179,
       "extraEntries": 0,
       "noResolve": false,
       "surgeRecommended": "domain-set",
@@ -523,7 +523,7 @@
       "category": "media",
       "defaultPolicy": "GlobalMedia",
       "description": "国际流媒体与娱乐服务合集",
-      "entries": 2165,
+      "entries": 2166,
       "extraEntries": 0,
       "noResolve": false,
       "surgeRecommended": "domain-set",
@@ -862,7 +862,7 @@
       "category": "core",
       "defaultPolicy": "日常代理",
       "description": "非中国大陆通用代理域名总集（MetaCubeX geolocation-!cn，Surge 建议使用 DOMAIN-SET）",
-      "entries": 27261,
+      "entries": 27278,
       "extraEntries": 0,
       "noResolve": false,
       "surgeRecommended": "domain-set",

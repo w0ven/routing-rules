@@ -1,3 +1,4 @@
+.g.ai
 .gemma.ai
 .deepmind.com
 .aistudio.google.com
