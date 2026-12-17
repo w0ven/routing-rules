@@ -130,6 +130,7 @@ scholar.google.ae
 +.sokuresu.ai
 +.suno.ai
 +.syntx.ai
++.tabbit.ai
 +.tapnow.ai
 +.tenbin.ai
 +.tinkoff.ai
@@ -22941,6 +22942,7 @@ firstsearch.oclc.org
 +.onlynudes.org
 +.ooni.org
 +.openai.org
++.openaifoundation.org
 +.opencreate.org
 +.opendroneid.org
 +.opengraphprotocol.org
