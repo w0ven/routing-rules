@@ -38,6 +38,7 @@
 +.skywork.ai
 +.suno.ai
 +.syntx.ai
++.tabbit.ai
 +.tapnow.ai
 +.topview.ai
 +.trae.ai
@@ -270,6 +271,7 @@ openaicomproductionae4b.blob.core.windows.net
 +.featuregates.org
 +.modelcontextprotocol.org
 +.openai.org
++.openaifoundation.org
 +.cursor.sh
 +.d.aiip.si
 +.chatgpt.site

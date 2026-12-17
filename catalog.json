@@ -33,7 +33,7 @@
   "stats": {
     "rulesetCount": 47,
     "moduleCount": 1,
-    "totalEntries": 146674
+    "totalEntries": 146677
   },
   "modules": [
     {
@@ -109,7 +109,7 @@
       "category": "ai",
       "defaultPolicy": "ChatGPT",
       "description": "ChatGPT / OpenAI / Sora / LiveKit / Arkose / Azure 静态资源全量域名",
-      "entries": 31,
+      "entries": 32,
       "extraEntries": 0,
       "noResolve": false,
       "surgeRecommended": "domain-set",
@@ -199,7 +199,7 @@
       "category": "ai",
       "defaultPolicy": "AI",
       "description": "全部海外 AI 合集（Claude + ChatGPT + Gemini + Intelligence + MetaCubeX category-ai-!cn）",
-      "entries": 281,
+      "entries": 283,
       "extraEntries": 3,
       "noResolve": true,
       "surgeRecommended": "rule-set",

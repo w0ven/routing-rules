@@ -28,4 +28,5 @@ openaiassets.blob.core.windows.net
 openaicomproductionae4b.blob.core.windows.net
 .featuregates.org
 .openai.org
+.openaifoundation.org
 .chatgpt.site
