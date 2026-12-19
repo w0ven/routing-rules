@@ -13,14 +13,14 @@
 | `ai-all` | `domain` | 283 | 3 | 全部海外 AI 合集（Claude + ChatGPT + Gemini + Intelligence + MetaCubeX category-ai-!cn） |
 | `speedtest` | `domain` | 20 | 0 | Ookla Speedtest 测速域名 |
 | `apple-cn` | `domain` | 165 | 0 | Apple 国内直连服务域名 |
-| `apple` | `domain` | 1671 | 0 | Apple 全部服务域名 |
+| `apple` | `domain` | 1673 | 0 | Apple 全部服务域名 |
 | `github` | `domain` | 66 | 0 | GitHub 全量域名 |
 | `microsoft` | `domain` | 758 | 0 | Microsoft 全量域名 |
 | `telegram` | `domain` | 21 | 12 | Telegram 全量域名（list 版含官方 IP 段） |
 | `twitter` | `domain` | 28 | 0 | X / Twitter 全量域名 |
 | `discord` | `domain` | 28 | 0 | Discord 全量域名 |
 | `crypto` | `domain` | 77 | 0 | 主流加密货币交易所（OKX / Binance / Bybit） |
-| `google` | `domain` | 1088 | 6681 | Google 全家桶域名（list 版含 Google IP 段） |
+| `google` | `domain` | 1088 | 6663 | Google 全家桶域名（list 版含 Google IP 段） |
 | `youtube` | `domain` | 179 | 0 | YouTube 全量域名 |
 | `netflix` | `domain` | 24 | 122 | Netflix 全量域名（list 版含官方 IP 段） |
 | `disney` | `domain` | 224 | 0 | Disney+ 全量域名 |
@@ -28,7 +28,7 @@
 | `tiktok` | `domain` | 40 | 0 | TikTok 国际版全量域名 |
 | `bilibili` | `domain` | 53 | 0 | BiliBili 全量域名 |
 | `china-media` | `domain` | 464 | 0 | 中国大陆主流流媒体域名 |
-| `global-media` | `domain` | 2166 | 0 | 国际流媒体与娱乐服务合集 |
+| `global-media` | `domain` | 2168 | 0 | 国际流媒体与娱乐服务合集 |
 | `steam` | `domain` | 61 | 0 | Steam 平台域名 |
 | `game-epic` | `domain` | 30 | 0 | Epic Games |
 | `game-ea` | `domain` | 165 | 0 | EA Games |
@@ -47,5 +47,5 @@
 | `httpdns-block` | `domain` | 67 | 0 | 国内 App HTTPDNS 解析域名拦截（Mihomo/Surge 通用，不含普通业务域） |
 | `test-check` | `domain` | 22 | 0 | 通用 IP / 测速 / DNS 泄露检测域名（干净版，不含 challenges.cloudflare.com） |
 | `block-adobe` | `domain` | 4 | 0 | Adobe 验证与遥测域名屏蔽 |
-| `global` | `domain` | 27278 | 0 | 非中国大陆通用代理域名总集（MetaCubeX geolocation-!cn，Surge 建议使用 DOMAIN-SET） |
+| `global` | `domain` | 26811 | 0 | 非中国大陆通用代理域名总集（MetaCubeX geolocation-!cn，Surge 建议使用 DOMAIN-SET） |
 | `cn` | `domain` | 110177 | 0 | 中国大陆直连域名总集（MetaCubeX cn，Surge 建议使用 DOMAIN-SET） |
