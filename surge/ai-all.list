@@ -49,6 +49,8 @@ DOMAIN-SUFFIX,vibes.ai
 DOMAIN-SUFFIX,x.ai
 DOMAIN-SUFFIX,youmind.ai
 DOMAIN-SUFFIX,claude.app
+DOMAIN-SUFFIX,lovable.app
+DOMAIN-SUFFIX,v0.app
 DOMAIN-SUFFIX,tensor.art
 DOMAIN-SUFFIX,cline.bot
 DOMAIN-SUFFIX,windsurf.build
@@ -170,6 +172,7 @@ DOMAIN-SUFFIX,intercomassets.com
 DOMAIN-SUFFIX,intercomcdn.com
 DOMAIN-SUFFIX,langchain.com
 DOMAIN-SUFFIX,llama.com
+DOMAIN-SUFFIX,lovableproject.com
 DOMAIN-SUFFIX,magnific.com
 DOMAIN-SUFFIX,manuscdn.com
 DOMAIN-SUFFIX,marscode.com

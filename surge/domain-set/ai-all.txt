@@ -49,6 +49,8 @@
 .x.ai
 .youmind.ai
 .claude.app
+.lovable.app
+.v0.app
 .tensor.art
 .cline.bot
 .windsurf.build
@@ -170,6 +172,7 @@ notebooklm-pa.googleapis.com
 .intercomcdn.com
 .langchain.com
 .llama.com
+.lovableproject.com
 .magnific.com
 .manuscdn.com
 .marscode.com

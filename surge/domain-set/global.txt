@@ -228,6 +228,7 @@ api.dashlytrack.app
 .karing.app
 .koshelek.app
 .libsolutions.app
+.lovable.app
 .lovina.app
 .meawallet.app
 .netlify.app
@@ -252,6 +253,7 @@ api.dashlytrack.app
 .solidifi.app
 .ss7.app
 .tokenplus.app
+.v0.app
 .vanadium.app
 .vercel.app
 .vkclips.app
@@ -7467,6 +7469,7 @@ firebaselogging-pa.googleapis.com
 .gopetition.com
 .gopivotal.com
 .goporngate.com
+.goqsystem.com
 .goragay.com
 .gordonmoore.com
 .goreforum.com
@@ -9277,6 +9280,7 @@ aurora-customization-usw2.lithium.com
 .lostbetsgames.com
 .lotcrap.com
 .louisvuitton.com
+.lovableproject.com
 .love4porn.com
 .loveamateurfacials.com
 .loveavvip.com
@@ -12442,6 +12446,7 @@ rsshub.rssforever.com
 .sfunpay.com
 .sh-xuxingda.com
 .shadbase.com
+.shadcn.com
 .shadeyouvpn.com
 .shadowcomplex.com
 .shadowlaunch.com
@@ -13931,6 +13936,7 @@ rsshub.umzzz.com
 .uyghurtribunal.com
 .uymaarip.com
 .v-av.com
+.v0.com
 .v2ex.com
 .v2ph.com
 .v2ray.com
@@ -13982,7 +13988,9 @@ rsshub.umzzz.com
 .veporn.com
 .vercel.com
 .vercel-dns.com
+.vercel-insights.com
 .vercel-status.com
+.vercel-storage.com
 .verily.com
 .verilylifesciences.com
 .verilystudyhub.com
@@ -15559,6 +15567,7 @@ rss.datuan.dev
 .jetbrains.dev
 .kiro.dev
 .librewolf.dev
+.lovable.dev
 .mdn.dev
 .mdnplay.dev
 .mdnyalp.dev
@@ -15587,9 +15596,11 @@ rss.datuan.dev
 .tfhub.dev
 .tg.dev
 .tryai.dev
+.turborepo.dev
 .demo.unlock-music.dev
 .sbti.unun.dev
 .usercontent.dev
+.v0.dev
 .v8.dev
 .vercel.dev
 .viet69.dev
@@ -17860,6 +17871,7 @@ o33249.ingest.us.sentry.io
 .gettyimages.co.jp
 .gmo-rast.co.jp
 .google.co.jp
+.goq.co.jp
 .gunmabank.co.jp
 .higobank.co.jp
 .hikosen.co.jp
@@ -21137,6 +21149,7 @@ analytics.mobile.yandex.net
 .stripe.network
 .tracker.network
 .wynd.network
+.bolt.new
 .claude.new
 .compresspdf.new
 .deck.new
