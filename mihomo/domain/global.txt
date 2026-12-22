@@ -98,6 +98,7 @@
 +.jiuse.ai
 +.karechat.ai
 +.kimi.ai
++.kling.ai
 +.leonardo.ai
 +.lmarena.ai
 +.lmstudio.ai
@@ -3013,6 +3014,7 @@ roovza.skadsdk.appsflyersdk.com
 +.arabxn.com
 +.arabysexy.com
 +.arcadewank.com
++.arcane.com
 +.arcgis.com
 +.arcgisonline.com
 +.architectural-cadcam.com
@@ -3430,6 +3432,7 @@ live.applicationinsights.azure.com
 +.banatfun.com
 +.bandag.com
 +.bandcamp.com
++.bandletale.com
 +.bandpage.com
 +.bandwagonhost.com
 +.bang-dream.com
@@ -3507,6 +3510,7 @@ live.applicationinsights.azure.com
 +.bdsmtubexxx.com
 +.bearteach.com
 +.beascoremodel.com
++.beastgames.com
 +.beastiegals.com
 +.beastysexlinks.com
 +.beastythumbs.com
@@ -5000,6 +5004,7 @@ public-us-pingsx.api.clonoth.com
 +.comparitech.com
 +.compass-system.com
 +.compass-systems.com
++.competetft.com
 +.compileheart.com
 +.computingreviews.com
 +.apple.comscoreresearch.com
@@ -6005,6 +6010,7 @@ rsshub.email-once.com
 +.ember3dp.com
 +.emberprinter.com
 +.emc.com
++.emea-competitiveops.com
 +.emerald.com
 +.emergingsolutions.com
 +.empflix.com
@@ -6556,6 +6562,7 @@ cisco.evergage.com
 +.feacbooke.com
 +.feacebook.com
 +.feanonlinear.com
++.feastables.com
 +.featurecam.com
 +.fecbbok.com
 +.fecbooc.com
@@ -7789,6 +7796,7 @@ supercell.helpshift.com
 +.hetzner.com
 +.hexatronik.com
 +.hexieshe.com
++.hextechmayhem.com
 +.heydoga.com
 +.heydouga.com
 +.heyuedi.com
@@ -9311,6 +9319,7 @@ aurora-customization-usw2.lithium.com
 +.lucasentertainment.com
 +.lucasfilm.com
 +.ludepress.com
++.lunchly.com
 +.lunchwithpype.com
 +.lupoporno.com
 +.lushstories.com
@@ -10028,6 +10037,8 @@ aurora-customization-usw2.lithium.com
 +.mpweekly.com
 +.mql5.com
 +.mrbdsm.com
++.mrbeastburger.com
++.mrbeastjobs.com
 +.mrchewsasianbeaver.com
 +.mrcong.com
 +.mrdeepfakes.com
@@ -11313,6 +11324,8 @@ xapi.ozon.com
 +.playporngame.com
 +.playporngames.com
 +.playpornogames.com
++.playriftbound.com
++.playruneterra.com
 +.playsexygame.com
 +.playshowtv.com
 +.playstation.com
@@ -12048,10 +12061,14 @@ ubisoft.siteintercept.qualtrics.com
 +.ridepenguin.com
 +.riot.com
 +.riot-games.com
++.riotcdn.com
++.riotesports.com
++.riotesportsdata.com
 +.riotforgegames.com
 +.riotgames.com
 +.riotpin.com
 +.riotpoints.com
++.riotsports.com
 +.ripple.com
 +.risextube.com
 +.rixcloud.com
@@ -12727,6 +12744,7 @@ rsshub.rssforever.com
 +.somee.com
 +.sonemic.com
 +.songjianjun.com
++.songofnunu.com
 +.sonorousporn.com
 +.sony.com
 +.sony-africa.com
@@ -13169,6 +13187,7 @@ cbsservice.aws.syncbak.com
 +.tdesktop.com
 +.teacherfucksteens.com
 +.teachmyass.com
++.teamfighttactics.com
 +.teamneedforspeed.com
 +.teamskeet.com
 +.teamspeak.com
@@ -13213,6 +13232,7 @@ cbsservice.aws.syncbak.com
 +.telesell.com
 +.tellapart.com
 +.tellmewhygame.com
++.tellstones.com
 +.templatemonster.com
 +.temu.com
 +.tenbyfotolia.com
@@ -13318,9 +13338,11 @@ cbsservice.aws.syncbak.com
 +.theleakbay.com
 +.thelegendarystarfy.com
 +.thelittleslush.com
++.themageseeker.com
 +.themarvelexperiencetour.com
 +.themathsfactor.com
 +.themilfmovies.com
++.themostdangerousgames.com
 +.thenationalpulse.com
 +.thenewgirlspooping.com
 +.thenewporn.com
@@ -13947,6 +13969,7 @@ rsshub.umzzz.com
 +.vagrantcloud.com
 +.vagrantup.com
 +.valeursactuelles.com
++.valorantesports.com
 +.valorinveste.com
 +.valoryirene.com
 +.value-domain.com
@@ -14469,6 +14492,7 @@ target.vk.com
 +.wildcamporn.com
 +.wildfanny.com
 +.wildfreevideos.com
++.wildriftesports.com
 +.wildxxxhardcore.com
 +.wiley.com
 +.casino.williamhill.com
@@ -17503,7 +17527,9 @@ deribit.cdn.prismic.io
 +.readthedocs.io
 +.redis.io
 +.zdnet.redvideo.io
++.rgmerch.io
 +.rgpub.io
++.riotgames.io
 +.saasexch.io
 +.scramble.io
 +.selectel.io
@@ -18403,6 +18429,7 @@ blizzard.nefficient.co.kr
 +.ootbstudio.co.kr
 +.pinterest.co.kr
 +.qualcomm.co.kr
++.riot-store.co.kr
 +.riotgames.co.kr
 +.sandisk.co.kr
 +.sena.co.kr
@@ -20691,6 +20718,7 @@ ood.opsource.net
 +.rayark.net
 +.rb.net
 +.rbxinfra.net
++.rdatasrv.net
 +.realamericanstories.net
 +.reastatic.net
 +.recaptcha.net
@@ -21646,6 +21674,7 @@ rsshub2.asailor.org
 +.basilisk-browser.org
 +.bdsmboard.org
 +.bdsmland.org
++.beastphilanthropy.org
 +.beepool.org
 +.bfnn.org
 +.biblesforamerica.org
@@ -24765,6 +24794,7 @@ holoxx.f5.si
 +.discord.store
 +.glitchproductions.store
 +.mimei.store
++.mrbeast.store
 +.nix.store
 +.svipshipin.store
 +.tgtime.store

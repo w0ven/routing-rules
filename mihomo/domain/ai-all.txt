@@ -18,6 +18,7 @@
 +.jasper.ai
 +.jetbrains.ai
 +.kimi.ai
++.kling.ai
 +.lmstudio.ai
 +.lovart.ai
 +.meta.ai

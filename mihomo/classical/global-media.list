@@ -243,6 +243,7 @@ DOMAIN,roovza.inapps.appsflyersdk.com
 DOMAIN,roovza.launches.appsflyersdk.com
 DOMAIN,roovza-launches.appsflyersdk.com
 DOMAIN,roovza.skadsdk.appsflyersdk.com
+DOMAIN-SUFFIX,arcane.com
 DOMAIN-SUFFIX,archiveofourown.com
 DOMAIN-SUFFIX,arcraiders.com
 DOMAIN-SUFFIX,argo-bdp.com
@@ -264,6 +265,7 @@ DOMAIN-SUFFIX,bamgrid.com
 DOMAIN,espn.api.edge.bamgrid.com
 DOMAIN,hulu.playback.edge.bamgrid.com
 DOMAIN-SUFFIX,bandcamp.com
+DOMAIN-SUFFIX,bandletale.com
 DOMAIN-SUFFIX,bang-dream.com
 DOMAIN-SUFFIX,battlebreakers.com
 DOMAIN-SUFFIX,battlefield.com
@@ -348,6 +350,7 @@ DOMAIN-SUFFIX,colorfulstage.com
 DOMAIN-SUFFIX,comic-growl.com
 DOMAIN-SUFFIX,comicbushi-web.com
 DOMAIN-SUFFIX,commandandconquer.com
+DOMAIN-SUFFIX,competetft.com
 DOMAIN,cdn-spotify-experiments.conductrics.com
 DOMAIN-SUFFIX,conquerwithcharacter.com
 DOMAIN-SUFFIX,convrgencegame.com
@@ -476,6 +479,7 @@ DOMAIN-SUFFIX,egta.com
 DOMAIN-SUFFIX,elderscrolls.com
 DOMAIN-SUFFIX,electronicarts.com
 DOMAIN-SUFFIX,embark-studios.com
+DOMAIN-SUFFIX,emea-competitiveops.com
 DOMAIN-SUFFIX,epicgames.com
 DOMAIN-SUFFIX,epicgamescdn.com
 DOMAIN-SUFFIX,eroge-road.com
@@ -585,6 +589,7 @@ DOMAIN-SUFFIX,heaven-burns-red.com
 DOMAIN,supercell.helpshift.com
 DOMAIN-SUFFIX,heroesofdragonage.com
 DOMAIN-SUFFIX,heroesofthestorm.com
+DOMAIN-SUFFIX,hextechmayhem.com
 DOMAIN-SUFFIX,hidive.com
 DOMAIN-SUFFIX,highmoonstudios.com
 DOMAIN-SUFFIX,historyofdota.com
@@ -859,6 +864,8 @@ DOMAIN-SUFFIX,playmation.com
 DOMAIN-SUFFIX,playnintendo.com
 DOMAIN-SUFFIX,playoverwatch.com
 DOMAIN-SUFFIX,playparagon.com
+DOMAIN-SUFFIX,playriftbound.com
+DOMAIN-SUFFIX,playruneterra.com
 DOMAIN-SUFFIX,playshowtv.com
 DOMAIN-SUFFIX,playstation.com
 DOMAIN-SUFFIX,playstationnetwork.com
@@ -936,10 +943,14 @@ DOMAIN-SUFFIX,resellablue.com
 DOMAIN-SUFFIX,revuestarlight.com
 DOMAIN-SUFFIX,riot.com
 DOMAIN-SUFFIX,riot-games.com
+DOMAIN-SUFFIX,riotcdn.com
+DOMAIN-SUFFIX,riotesports.com
+DOMAIN-SUFFIX,riotesportsdata.com
 DOMAIN-SUFFIX,riotforgegames.com
 DOMAIN-SUFFIX,riotgames.com
 DOMAIN-SUFFIX,riotpin.com
 DOMAIN-SUFFIX,riotpoints.com
+DOMAIN-SUFFIX,riotsports.com
 DOMAIN-SUFFIX,ro-blox.com
 DOMAIN-SUFFIX,roadblocks.com
 DOMAIN-SUFFIX,roblocks.com
@@ -985,6 +996,7 @@ DOMAIN-SUFFIX,snkesports.com
 DOMAIN-SUFFIX,snowmiku.com
 DOMAIN-SUFFIX,solidstate.com
 DOMAIN-SUFFIX,sonemic.com
+DOMAIN-SUFFIX,songofnunu.com
 DOMAIN-SUFFIX,sonyclassics.com
 DOMAIN-SUFFIX,sonyentertainmentnetwork.com
 DOMAIN-SUFFIX,sonypictures.com
@@ -1065,11 +1077,14 @@ DOMAIN-SUFFIX,swtor.com
 DOMAIN-SUFFIX,syosetu.com
 DOMAIN-SUFFIX,take2games.com
 DOMAIN-SUFFIX,tarkov.com
+DOMAIN-SUFFIX,teamfighttactics.com
 DOMAIN-SUFFIX,teamneedforspeed.com
 DOMAIN-SUFFIX,tellmewhygame.com
+DOMAIN-SUFFIX,tellstones.com
 DOMAIN-SUFFIX,thedreadwolfrises.com
 DOMAIN-SUFFIX,thehulubraintrust.com
 DOMAIN-SUFFIX,thelegendarystarfy.com
+DOMAIN-SUFFIX,themageseeker.com
 DOMAIN-SUFFIX,themarvelexperiencetour.com
 DOMAIN-SUFFIX,thesims.com
 DOMAIN-SUFFIX,thesims3.com
@@ -1130,6 +1145,7 @@ DOMAIN-SUFFIX,uo.com
 DOMAIN-SUFFIX,uoherald.com
 DOMAIN-SUFFIX,uplay.com
 DOMAIN-SUFFIX,content-ause1-ur-discovery1.uplynk.com
+DOMAIN-SUFFIX,valorantesports.com
 DOMAIN-SUFFIX,valvesoftware.com
 DOMAIN-SUFFIX,vhxqa1.com
 DOMAIN-SUFFIX,vhxqa2.com
@@ -1170,6 +1186,7 @@ DOMAIN-SUFFIX,wiipartyu.com
 DOMAIN-SUFFIX,wiisports.com
 DOMAIN-SUFFIX,wiisportsresort.com
 DOMAIN-SUFFIX,wiiugamepad.com
+DOMAIN-SUFFIX,wildriftesports.com
 DOMAIN-SUFFIX,wimpmusic.com
 DOMAIN-SUFFIX,withyoutube.com
 DOMAIN-SUFFIX,wmsjsteam.com
@@ -1380,7 +1397,9 @@ DOMAIN-SUFFIX,olevod.io
 DOMAIN-SUFFIX,papermc.io
 DOMAIN-SUFFIX,playshow.io
 DOMAIN-SUFFIX,quanben.io
+DOMAIN-SUFFIX,rgmerch.io
 DOMAIN-SUFFIX,rgpub.io
+DOMAIN-SUFFIX,riotgames.io
 DOMAIN,disney.my.sentry.io
 DOMAIN-SUFFIX,snmc.io
 DOMAIN-SUFFIX,thunderstore.io
@@ -1499,6 +1518,7 @@ DOMAIN,blizzard.nefficient.co.kr
 DOMAIN-SUFFIX,nexoncdn.co.kr
 DOMAIN-SUFFIX,nexongames.co.kr
 DOMAIN-SUFFIX,nintendo.co.kr
+DOMAIN-SUFFIX,riot-store.co.kr
 DOMAIN-SUFFIX,riotgames.co.kr
 DOMAIN-SUFFIX,tgdaily.co.kr
 DOMAIN-SUFFIX,youtube.co.kr
@@ -1576,6 +1596,7 @@ DOMAIN,dlmobilegarena-a.akamaihd.net
 DOMAIN,eaassets-a.akamaihd.net
 DOMAIN,lolstatic-a.akamaihd.net
 DOMAIN,origin-a.akamaihd.net
+DOMAIN,riotgamespatcher-a.akamaihd.net
 DOMAIN,steamcdn-a.akamaihd.net
 DOMAIN,steamcommunity-a.akamaihd.net
 DOMAIN,steamstore-a.akamaihd.net
@@ -1844,6 +1865,7 @@ DOMAIN-SUFFIX,pvp.net
 DOMAIN-SUFFIX,pximg.net
 DOMAIN-SUFFIX,rayark.net
 DOMAIN-SUFFIX,rbxinfra.net
+DOMAIN-SUFFIX,rdatasrv.net
 DOMAIN-SUFFIX,restream-media.net
 DOMAIN-SUFFIX,riot.net
 DOMAIN-SUFFIX,riotcdn.net
