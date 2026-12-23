@@ -33,7 +33,7 @@
   "stats": {
     "rulesetCount": 47,
     "moduleCount": 1,
-    "totalEntries": 146214
+    "totalEntries": 146285
   },
   "modules": [
     {
@@ -199,7 +199,7 @@
       "category": "ai",
       "defaultPolicy": "AI",
       "description": "全部海外 AI 合集（Claude + ChatGPT + Gemini + Intelligence + MetaCubeX category-ai-!cn）",
-      "entries": 283,
+      "entries": 287,
       "extraEntries": 3,
       "noResolve": true,
       "surgeRecommended": "rule-set",
@@ -523,7 +523,7 @@
       "category": "media",
       "defaultPolicy": "GlobalMedia",
       "description": "国际流媒体与娱乐服务合集",
-      "entries": 2168,
+      "entries": 2191,
       "extraEntries": 0,
       "noResolve": false,
       "surgeRecommended": "domain-set",
@@ -862,7 +862,7 @@
       "category": "core",
       "defaultPolicy": "日常代理",
       "description": "非中国大陆通用代理域名总集（MetaCubeX geolocation-!cn，Surge 建议使用 DOMAIN-SET）",
-      "entries": 26811,
+      "entries": 26855,
       "extraEntries": 0,
       "noResolve": false,
       "surgeRecommended": "domain-set",

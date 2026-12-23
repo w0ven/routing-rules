@@ -2067,6 +2067,7 @@ spectator.ppy.sh
 +.9anime.to
 +.gimy.to
 +.imdb.to
++.volna.top
 +.yucf.top
 +.disneyturkiye.com.tr
 +.youtube.com.tr
