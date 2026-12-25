@@ -188,8 +188,6 @@ cma.itunes.apple.com
 downloaddispatch.itunes.apple.com
 entitlements-edge.itunes.apple.com
 fpinit.itunes.apple.com
-hls.itunes.apple.com
-hls-amt.itunes.apple.com
 inappcheck.itunes.apple.com
 init.itunes.apple.com
 iosapps.itunes.apple.com
@@ -218,7 +216,6 @@ sync.itunes.apple.com
 tf-feedback.itunes.apple.com
 universal-activity-service.itunes.apple.com
 upp.itunes.apple.com
-uts-api.itunes.apple.com
 itunesconnect.apple.com
 amp-api-edge.media.apple.com
 +.music.apple.com
@@ -235,7 +232,6 @@ podcasts.apple.com
 amp-api.podcasts.apple.com
 +.tv.apple.com
 +.applemusic.com
-tv.applemusic.com
 +.applemusicconnect.com
 +.applemusicfestival.com
 +.applepodcasts.com
@@ -262,8 +258,6 @@ ws.audioscrobbler.com
 +.babble.com
 +.babyzone.com
 +.bamgrid.com
-espn.api.edge.bamgrid.com
-hulu.playback.edge.bamgrid.com
 +.bandcamp.com
 +.bandletale.com
 +.bang-dream.com
@@ -451,7 +445,6 @@ cdn-spotify-experiments.conductrics.com
 +.dtvce.com
 +.dungeonkeeper.com
 +.ea.com
-ssl-lvlt.cdn.ea.com
 +.ea-anz-press.com
 +.eaaccess.com
 +.eablackbox.com
@@ -827,7 +820,6 @@ datarouter.apps.netherrealm.com
 +.nivodz.com
 +.njpw1972.com
 +.now.com
-api.viu.now.com
 +.now-ashare.com
 +.now-tv.com
 +.nowe.com
@@ -1117,7 +1109,6 @@ alibaba.cdn.steampipe.steamcontent.com
 +.tiktokvapp.com
 +.titanfall.com
 +.tnt-ea.com
-rtm.tnt-ea.com
 +.tonyhawk.com
 +.tonyhawkthegame.com
 +.tospotify.com
@@ -1924,6 +1915,7 @@ steamugcquincy.blob.core.windows.net
 +.2kcoretech.online
 +.2kweb.online
 +.copy2000.online
++.delta-dubbing.online
 +.konami-igaming.online
 +.konamigaming.online
 +.agedm.org

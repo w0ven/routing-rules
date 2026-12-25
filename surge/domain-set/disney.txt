@@ -19,8 +19,6 @@
 .babble.com
 .babyzone.com
 .bamgrid.com
-espn.api.edge.bamgrid.com
-hulu.playback.edge.bamgrid.com
 .callhulu.com
 .detpress.com
 .dilcdn.com

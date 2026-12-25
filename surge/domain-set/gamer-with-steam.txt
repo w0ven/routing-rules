@@ -90,7 +90,6 @@ ubisoft-uplay-savegames.s3.amazonaws.com
 .drmario-world.com
 .dungeonkeeper.com
 .ea.com
-ssl-lvlt.cdn.ea.com
 .ea-anz-press.com
 .eaaccess.com
 .eablackbox.com
@@ -294,7 +293,6 @@ alibaba.cdn.steampipe.steamcontent.com
 .tiburon.com
 .titanfall.com
 .tnt-ea.com
-rtm.tnt-ea.com
 .twinmotion.com
 .ubi.com
 .ubisoft.com

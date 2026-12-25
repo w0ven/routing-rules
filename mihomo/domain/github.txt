@@ -19,12 +19,10 @@ production-copilot-host-westus.webpubsub.azure.com
 +.githubcopilot.com
 +.githubhackathon.com
 +.githubnext.com
-copilot-workspace.githubnext.com
 +.githubstatus.com
 +.githubsupport.com
 +.githubuniverse.com
 +.githubusercontent.com
-copilot-proxy.githubusercontent.com
 copilot-telemetry.githubusercontent.com
 copilot-telemetry-service.githubusercontent.com
 +.myoctocat.com

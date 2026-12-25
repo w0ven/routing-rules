@@ -39,7 +39,6 @@ DOMAIN-SUFFIX,dragonagekeep.com
 DOMAIN-SUFFIX,dragonagemovie.com
 DOMAIN-SUFFIX,dungeonkeeper.com
 DOMAIN-SUFFIX,ea.com
-DOMAIN,ssl-lvlt.cdn.ea.com
 DOMAIN-SUFFIX,ea-anz-press.com
 DOMAIN-SUFFIX,eaaccess.com
 DOMAIN-SUFFIX,eablackbox.com
@@ -132,7 +131,6 @@ DOMAIN-SUFFIX,tiberiumalliances.com
 DOMAIN-SUFFIX,tiburon.com
 DOMAIN-SUFFIX,titanfall.com
 DOMAIN-SUFFIX,tnt-ea.com
-DOMAIN,rtm.tnt-ea.com
 DOMAIN-SUFFIX,ultimaforever.com
 DOMAIN-SUFFIX,ultimaonline.com
 DOMAIN-SUFFIX,unravel2.com

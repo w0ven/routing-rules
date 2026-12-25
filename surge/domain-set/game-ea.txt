@@ -39,7 +39,6 @@ cloudsync-prod.s3.amazonaws.com
 .dragonagemovie.com
 .dungeonkeeper.com
 .ea.com
-ssl-lvlt.cdn.ea.com
 .ea-anz-press.com
 .eaaccess.com
 .eablackbox.com
@@ -132,7 +131,6 @@ ssl-lvlt.cdn.ea.com
 .tiburon.com
 .titanfall.com
 .tnt-ea.com
-rtm.tnt-ea.com
 .ultimaforever.com
 .ultimaonline.com
 .unravel2.com

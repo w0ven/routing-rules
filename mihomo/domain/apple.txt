@@ -196,7 +196,6 @@ adcdownload.apple.com
 +.advertising.apple.com
 +.api-adservices.apple.com
 appldnld.apple.com
-apple-tv-plus-press.apple.com
 amp-api.apps.apple.com
 amp-api-edge.apps.apple.com
 amp-api-search-edge.apps.apple.com
@@ -249,8 +248,6 @@ cma.itunes.apple.com
 downloaddispatch.itunes.apple.com
 entitlements-edge.itunes.apple.com
 fpinit.itunes.apple.com
-hls.itunes.apple.com
-hls-amt.itunes.apple.com
 inappcheck.itunes.apple.com
 init.itunes.apple.com
 iosapps.itunes.apple.com
@@ -279,7 +276,6 @@ sync.itunes.apple.com
 tf-feedback.itunes.apple.com
 universal-activity-service.itunes.apple.com
 upp.itunes.apple.com
-uts-api.itunes.apple.com
 itunesconnect.apple.com
 configuration.ls.apple.com
 gsp10-ssl-cn.ls.apple.com
@@ -398,7 +394,6 @@ cdn4.apple-mapkit.com
 +.applelink.com
 +.applemagickeyboard.com
 +.applemusic.com
-tv.applemusic.com
 +.applemusicconnect.com
 +.applemusicfestival.com
 +.applemx-icloud.com

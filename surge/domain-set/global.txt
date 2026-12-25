@@ -1993,7 +1993,6 @@ adstudio-assets.scdn.co
 .snapkit.co
 .ssglobal.co
 .stackoverflow.co
-.supertop.co
 .surflite.co
 .swag-live.co
 .swapspace.co
@@ -2130,7 +2129,6 @@ adstudio-assets.scdn.co
 .24hbook.com
 .24hjav.com
 .24porn.com
-.265.com
 .265sdwe3.com
 .2789av.com
 .2adultflashgames.com
@@ -2431,6 +2429,7 @@ adstudio-assets.scdn.co
 .admob.com
 .admob-cn.com
 .adobe.com
+.advertising.adobe.com
 .adobe-aemassets-value.com
 .adobe-audience-finder.com
 .adobe-video-partner-finder.com
@@ -2919,6 +2918,10 @@ vsmarketplacebadge.apphb.com
 .appl4e.com
 .appla.com
 .apple.com
+.advertising.apple.com
+.api-adservices.apple.com
+.iad.apple.com
+.iadsdk.apple.com
 .apple-cloudkit.com
 .apple-darwin.com
 .apple-dns.com
@@ -3373,6 +3376,7 @@ ws.audioscrobbler.com
 .aznude.com
 .azure.com
 dc.applicationinsights.azure.com
+.in.applicationinsights.azure.com
 live.applicationinsights.azure.com
 .azure-dns.com
 .azure-sphere.com
@@ -3900,6 +3904,7 @@ dl.begellhouse.com
 .binance.com
 .binanceapi.com
 .binancecnt.com
+.binancefuture.com
 .binancezh.com
 .bing.com
 .bing123.com
@@ -4579,7 +4584,6 @@ browser-intake-datadoghq.com
 .cbsstatic.com
 .cbssvideo.com
 .southpark.cc.com
-.clickserve.cc-dt.com
 .cc18tv.com
 .ccav691api.com
 .ru.ccb.com
@@ -4737,7 +4741,6 @@ licdn.cn.cdn20.com
 .chinadecoding.com
 .chinaeconomicreview.com
 .chinafile.com
-.hk.chinamobile.com
 .chinamule.com
 .chinanewscenter.com
 .chinasocialdemocraticparty.com
@@ -5367,7 +5370,6 @@ http-intake.logs.us5.datadoghq.com
 .desktopmovie.com
 .dessci.com
 .destinationbim.com
-.www.destinationurl.com
 .detentiongirls.com
 .detpress.com
 .dettol.com
@@ -5576,6 +5578,7 @@ sentry.dev-my.com
 .dlsitestudio.com
 .dlyoutube.com
 .dmm.com
+.ad.games.dmm.com
 .dmm-extension.com
 .dmmapis.com
 .dmmrex.com
@@ -5762,6 +5765,9 @@ sentry.dev-my.com
 .dulceecuador.com
 .dungeonkeeper.com
 .duolingo.com
+.ads-api.duolingo.com
+.metrics.duolingo.com
+.analytics.vpc.duolingo.com
 .duoweiweek.com
 .duplicati.com
 .durex.com
@@ -6289,6 +6295,8 @@ cisco.evergage.com
 .facebooik.com
 .facebooj.com
 .facebook.com
+.analytics.facebook.com
+.pixel.facebook.com
 .facebook-corp.com
 .facebook-covid-19.com
 .facebook-ebook.com
@@ -7297,6 +7305,8 @@ straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
 .gitbook.com
 .raw.githack.com
 .github.com
+.cafe.github.com
+.collector.github.com
 .github1s.com
 .githubapp.com
 .githubassets.com
@@ -7368,6 +7378,7 @@ copilot-telemetry-service.githubusercontent.com
 .gofuckmenow.com
 .gofundme.com
 .gog.com
+.insights-collector.gog.com
 .gog-services.com
 .gog-statics.com
 .gogalaxy.com
@@ -7398,6 +7409,7 @@ copilot-telemetry-service.githubusercontent.com
 .googil.com
 .googl.com
 .google.com
+.adservice.google.com
 alt1-mtalk.google.com
 alt2-mtalk.google.com
 alt3-mtalk.google.com
@@ -7405,6 +7417,14 @@ alt4-mtalk.google.com
 alt5-mtalk.google.com
 alt6-mtalk.google.com
 analytics.google.com
+.analytics-alv.google.com
+.fcmatch.google.com
+.googleadapis.l.google.com
+.pagead.l.google.com
+.partnerad.l.google.com
+.mail-ads.google.com
+.marketingplatform.google.com
+.mobileads.google.com
 mtalk.google.com
 .google-analytics.com
 .google-analytics-cn.com
@@ -7419,9 +7439,7 @@ mtalk.google.com
 .googleapis.com
 firebaselogging.googleapis.com
 firebaselogging-pa.googleapis.com
-.googleapis-cn.com
 .googleapps.com
-.googleapps-cn.com
 .googlearth.com
 .googleartproject.com
 .googleblog.com
@@ -7537,7 +7555,6 @@ firebaselogging-pa.googleapis.com
 .gsccdn.com
 .gshow.com
 .gstatic.com
-.gstatic-cn.com
 .gsuite.com
 .gtricks.com
 .gtvmediagroupfairfund.com
@@ -7559,9 +7576,7 @@ firebaselogging-pa.googleapis.com
 .gvlib.com
 .gvt0.com
 .gvt1.com
-.gvt1-cn.com
 .gvt2.com
-.gvt2-cn.com
 .gvt3.com
 .gvt5.com
 .gvt6.com
@@ -7988,6 +8003,7 @@ supercell.helpshift.com
 .hoxx.com
 .hoyolab.com
 .hoyoverse.com
+.log-upload-os.hoyoverse.com
 .hp.com
 .hp-imagine.com
 .hp-infolab.com
@@ -8450,6 +8466,8 @@ imperial.insendi.com
 .instagmania.com
 .instagor.com
 .instagram.com
+.graph.instagram.com
+.graph-fallback.instagram.com
 .instagram-brand.com
 .instagram-engineering.com
 .instagram-help.com
@@ -9645,6 +9663,8 @@ aurora-customization-usw2.lithium.com
 .mickybells.com
 .micoach.com
 .microsoft.com
+.data.microsoft.com
+.telemetry.microsoft.com
 .microsoft-give.com
 .microsoft-int.com
 .microsoft-ppe.com
@@ -10064,6 +10084,7 @@ aurora-customization-usw2.lithium.com
 .msidentity.com
 .msinnovationchallenge.com
 .msn.com
+.browser.events.data.msn.com
 .msnewskids.com
 .msnkids.com
 .msocdn.com
@@ -10106,6 +10127,9 @@ aurora-customization-usw2.lithium.com
 .mxroutehelp.com
 .my.com
 alt-r.my.com
+.target.my.com
+.tracker.my.com
+.tracker-api.my.com
 .my-enema.com
 .my-formosa.com
 .my-manager-account.com
@@ -10768,7 +10792,6 @@ datarouter.apps.netherrealm.com
 .oanda.com
 .oanencore.com
 .oann.com
-.gtm.oasisfeng.com
 .oath.com
 .oauthz.com
 .objectarx.com
@@ -10815,7 +10838,6 @@ datarouter.apps.netherrealm.com
 .ohsexfilm.com
 .ohsexotube.com
 .ohyeah1080.com
-.apps5.oingo.com
 .oiobbs.com
 .okaapps.com
 .okayfreedom.com
@@ -11785,7 +11807,6 @@ rsshub.pseudoyu.com
 .pwabuilder.com
 .pwmnet.com
 .pwnedpasswords.com
-.www.pxcc.com
 .pypl.com
 .q13.com
 .q13fox.com
@@ -11796,7 +11817,6 @@ rsshub.pseudoyu.com
 .qgcmz.com
 .qianglie.com
 .qiangwaikan.com
-.qiao-cn.com
 .qinav.com
 .qise100.com
 agb9r0ad.qllfkl.com
@@ -11997,6 +12017,7 @@ ubisoft.siteintercept.qualtrics.com
 .redditspace.com
 .redditstatic.com
 .redditstatus.com
+.reddituploads.com
 .redfaptube.com
 .redgifs.com
 .redhat.com
@@ -13447,6 +13468,7 @@ medone-education.thieme.com
 .tigervpn.com
 .tik-tokapi.com
 .tiktok.com
+.analytics.tiktok.com
 .tiktok-minis.com
 .tiktokcdn.com
 .tiktokcdn-eu.com
@@ -13867,6 +13889,14 @@ rsshub.umzzz.com
 .uninhibitedcomix.com
 .unity.com
 .unity3d.com
+.analytics.cloud.unity3d.com
+.cdp.cloud.unity3d.com
+.perf.cloud.unity3d.com
+.perf-events.cloud.unity3d.com
+.config.uca.cloud.unity3d.com
+.iads.unity3d.com
+.prd-lender.cdp.internal.unity3d.com
+.unityads.unity3d.com
 .universalbeijingresort.com
 .universalhorrorunleashed.com
 .universalkidsresort.com
@@ -14010,6 +14040,7 @@ rsshub.umzzz.com
 .ventureswell.com
 .veporn.com
 .vercel.com
+.vercel-analytics.com
 .vercel-dns.com
 .vercel-insights.com
 .vercel-status.com
@@ -14150,6 +14181,9 @@ rt.services.visualstudio.com
 .vk.com
 adblogger.vk.com
 ads.vk.com
+.adv.vk.com
+.analytics.vk.com
+.ms.vk.com
 target.vk.com
 .vk-apps.com
 .vkcache.com
@@ -14712,6 +14746,7 @@ rss.wudifeixue.com
 .xgtd3.com
 .xh-porn.com
 .xhamster.com
+.collector.xhamster.com
 .xhamster18.com
 .xhamster19.com
 .xhamster2.com
@@ -14946,6 +14981,9 @@ rss.wudifeixue.com
 .xzxxtube.com
 .y2mate.com
 .yahoo.com
+.ads.yahoo.com
+.gemini.yahoo.com
+.ysm.yahoo.com
 .yahooapis.com
 .yahoofinance.com
 .yahoohealth.com
@@ -14959,8 +14997,11 @@ rss.wudifeixue.com
 .yammer.com
 .yandex.com
 ads.yandex.com
+.adv.yandex.com
+.appmetrica.yandex.com
 clck.yandex.com
 mc.yandex.com
+.metrika.yandex.com
 pixel.yandex.com
 .yandex-team.com
 .yandexdataschool.com
@@ -14968,6 +15009,7 @@ pixel.yandex.com
 .yandexmetrica.com
 .yango.com
 ads.yango.com
+.appmetrica.yango.com
 clck.yango.com
 mc.yango.com
 .yango-ads.com
@@ -15072,6 +15114,7 @@ mc.yango.com
 .youtooz.com
 .youtrannytube.com
 .youtube.com
+.ads.youtube.com
 .youtube-3rd-party.com
 .youtube-nocookie.com
 .youtubecisco.com
@@ -16367,6 +16410,7 @@ sentry.dev-my.games
 .scat.gold
 .goog
 .google
+.adtrafficquality.google
 .share.america.gov
 .americorps.gov
 .archives.gov
@@ -18605,6 +18649,7 @@ rss.littlebaby.life
 .spotify.link
 .teensnow.link
 .tryst.link
+.vercel.link
 .viet69.link
 .vk.link
 .vnet.link
@@ -19485,6 +19530,7 @@ time.smg.gov.mo
 .akamaitech.net
 .akamaitechnologies.net
 .akamaized.net
+.tiktokcdn.com.akamaized.net
 p16-tiktokcdn-com.akamaized.net
 .akamaized-staging.net
 .akami.net
@@ -19824,7 +19870,6 @@ bbs.boingboing.net
 .danke4china.net
 .daoc.net
 .dartsearch.net
-.dartsearch-cn.net
 .daum.net
 .daumcdn.net
 .l-0005.dc-msedge.net
@@ -19911,11 +19956,13 @@ bbs.boingboing.net
 .ecotect.net
 .edengay.net
 .edgecastcdn.net
-sa78gs.wpc.edgecastcdn.net
-sni1dcb6gl.wpc.edgecastcdn.net
 .edgefonts.net
 .edgekey.net
+.tiktokv.com.edgekey.net
 .edgesuite.net
+.tiktokcdn.com.edgesuite.net
+.tiktokcdn-us.com.edgesuite.net
+.tiktokv.com.edgesuite.net
 .efproject.net
 .elog-ch.net
 .emblstatic.net
@@ -20098,14 +20145,10 @@ gog-cdn-lumen.secure2.footprint.net
 .gohentai.net
 .golang.net
 .gonglchuangl.net
-.gongyichuangyi.net
 .google.net
 .google-access.net
 .googlecert.net
 .googlefiber.net
-.avail.googleflights.net
-.qpx.googleflights.net
-.googleflights-cn.net
 .googlezip.net
 .gopivotal.net
 .gotraffic.net
@@ -20721,8 +20764,10 @@ ood.opsource.net
 .rdatasrv.net
 .realamericanstories.net
 .reastatic.net
-.recaptcha.net
-.recaptcha-cn.net
+.admin.recaptcha.net
+.api.recaptcha.net
+.api-secure.recaptcha.net
+.api-verify.recaptcha.net
 .reckitt.net
 .reckittbenckiser.net
 .recode.net
@@ -21115,8 +21160,10 @@ stats.vk-portal.net
 .yahoo.net
 .yahoodns.net
 .yandex.net
+.appmetrica.yandex.net
 clck.yandex.net
 mc.yandex.net
+.metrika.yandex.net
 analytics.mobile.yandex.net
 .yandex-bank.net
 .yandexadexchange.net
@@ -21510,6 +21557,7 @@ rss.owo.nz
 .dasaob.online
 .dbo-dengi.online
 .delets.online
+.delta-dubbing.online
 .dert.online
 .ero-labs.online
 .erolabs.online
@@ -23694,6 +23742,8 @@ stats.avito.ru
 .durex.ru
 .dvbank.ru
 .dzen.ru
+.log.dzen.ru
+.ms.dzen.ru
 .dzeninfra.ru
 .e-goods.ru
 .ebaysocial.ru
@@ -23766,6 +23816,7 @@ stats.avito.ru
 .idecosoftware.ru
 .ikea.ru
 .imgsmail.ru
+.radar.imgsmail.ru
 .in-bank.ru
 .inbox.ru
 .ingobank.ru
@@ -23816,15 +23867,20 @@ stats.avito.ru
 .lockobank.ru
 .mail.ru
 1l-hit.mail.ru
+.ad.mail.ru
 ad4.mail.ru
+.alt-ad.mail.ru
 an.mail.ru
 b2.mail.ru
 bs.mail.ru
+.r.mail.ru
 r0.mail.ru
 r1.mail.ru
 reklama.mail.ru
+.relap.mail.ru
 rs.mail.ru
 t.mail.ru
+.top-fwz1.mail.ru
 top-staging.mail.ru
 whiteline.mail.ru
 xray.mail.ru
@@ -23854,6 +23910,9 @@ xray.mail.ru
 api.mindbox.ru
 api-js.mindbox.ru
 api-staging.mindbox.ru
+.e.mindbox.ru
+.g.mindbox.ru
+.s.mindbox.ru
 sentry.mindbox.ru
 .mindbox-notifications.ru
 .mini.ru
@@ -23867,6 +23926,8 @@ sentry.mindbox.ru
 .ssb.msk.ru
 .mspbank.ru
 .mts.ru
+.a.mts.ru
+.obs.mts.ru
 .mts-link.ru
 .mtsbank.ru
 .mtsdengi.ru
@@ -24018,7 +24079,9 @@ stats.rustore.ru
 .rwbautomation.ru
 .rwbgeo.ru
 .sber.ru
+.ads.sber.ru
 .sberbank.ru
+.clickstream.sberbank.ru
 visor.sberbank.ru
 .sberspasibo.ru
 .sbibankllc.ru
@@ -24167,6 +24230,8 @@ ads.vk.ru
 adv.vk.ru
 advk.vk.ru
 analytics.vk.ru
+.ms.vk.ru
+.target.vk.ru
 .vk-analytics.ru
 .vk-apps.ru
 .vk-records.ru
@@ -24274,10 +24339,20 @@ web-analytics.wildberries.ru
 .yahoo.ru
 .yaklass.ru
 .yandex.ru
+.adfox.yandex.ru
 adfstat.yandex.ru
+.ads.yandex.ru
 adsdk.yandex.ru
+.adv.yandex.ru
 amc.yandex.ru
+.an.yandex.ru
+.appmetrica.yandex.ru
+.bs.yandex.ru
+.clck.yandex.ru
+.counter.yandex.ru
 informer.yandex.ru
+.mc.yandex.ru
+.metrika.yandex.ru
 log.strm.yandex.ru
 .yandex-metrica.ru
 report.ap.yandex-net.ru
@@ -25492,6 +25567,8 @@ rsshub.rss.tips
 .vhx.tv
 .videomega.tv
 .viqeo.tv
+.ads.viqeo.tv
+.metrics.viqeo.tv
 sentry.viqeo.tv
 .viu.tv
 .washa.tv
@@ -26795,6 +26872,7 @@ ad-display.diwodiwo.xyz
 .yahoo
 .yamaxun
 .yandex
+.ads.yandex
 .youtube
 .intel.yt
 .pearsoninstitute.ac.za
